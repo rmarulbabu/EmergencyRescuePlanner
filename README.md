@@ -58,9 +58,16 @@ Minimum Cost: 8
 IDS Path: ['A', 'B', 'D', 'H', 'K', 'L']
 ```
 
+## Tests
+
+```bash
+python -m unittest
+```
+
 ## Project Files
 
 - `rescue_route.py` — graph, travel costs, and the BFS, UCS, and IDS implementations.
+- `test_rescue_route.py` — unit tests for BFS, UCS, IDS, and unreachable goals.
 - `README.md` — project documentation.
 
 ## Author
