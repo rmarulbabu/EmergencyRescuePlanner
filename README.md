@@ -1,10 +1,10 @@
 # Emergency Rescue Route Planner
 
-An AI practical project that models an emergency rescue robot traveling from an entrance to a patient's location through a directed graph.
+An AI practical project that models an emergency rescue robot travelling from an entrance to a patient's location through a directed graph, and compares three classic search strategies for finding the route.
 
 ## Objective
 
-Find a route from location `A` (entrance) to location `L` (patient) using three search strategies:
+Find a route from location `A` (entrance) to location `L` (patient) using:
 
 - **Breadth-First Search (BFS):** finds a path with the fewest edges.
 - **Uniform-Cost Search (UCS):** finds the least-cost path using the defined travel costs.
@@ -34,7 +34,7 @@ J -> K
 K -> L
 ```
 
-Travel costs are defined in `planner.py` and are used by UCS.
+Travel costs for each edge are defined in `rescue_route.py` and are used by UCS.
 
 ## Requirements
 
@@ -43,22 +43,13 @@ Travel costs are defined in `planner.py` and are used by UCS.
 
 ## Run
 
-From the project directory, run:
-
 ```bash
-python planner.py
+python rescue_route.py
 ```
 
-The search implementation is executable directly from `planner.py`, so running the command prints the BFS path, UCS path, minimum cost, and IDS path.
+This prints the BFS path, the UCS path with its minimum cost, and the IDS path.
 
-## Project Files
-
-- `planner.py` - stores the route-planning implementation and project notes.
-- `README.md` - project documentation.
-
-## Expected Search Results
-
-For the configured graph, the search implementation returns:
+## Expected Output
 
 ```text
 BFS Path: ['A', 'B', 'D', 'H', 'K', 'L']
@@ -66,3 +57,15 @@ UCS Path: ['A', 'B', 'E', 'H', 'K', 'L']
 Minimum Cost: 8
 IDS Path: ['A', 'B', 'D', 'H', 'K', 'L']
 ```
+
+## Project Files
+
+- `rescue_route.py` — graph, travel costs, and the BFS, UCS, and IDS implementations.
+- `README.md` — project documentation.
+
+## Author
+
+**Arul Babu** — Computer Science Engineering student, Coimbatore, Tamil Nadu, India.
+
+- GitHub: [github.com/rmarulbabu](https://github.com/rmarulbabu)
+- Portfolio: [codebyarul.onrender.com](https://codebyarul.onrender.com/)
